@@ -1,0 +1,31 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Acquire-By-Hash: yes
+Architectures: arm64
+Codename: trixie
+Components: main
+Date: Fri, 04 Dec 2026 14:34:14 +0000
+Description: PiSampler packages for 64-bit Raspberry Pi OS trixie
+Label: PiSampler
+Origin: PiSampler
+Suite: trixie
+MD5Sum:
+ 4943f3a1d273c27aa561c94f5567f91c             3612 main/binary-arm64/Packages
+ 4c74ed5e957e2a741aec1374645cd600             1162 main/binary-arm64/Packages.gz
+SHA1:
+ fba76c396da4412a8aa70ffe771f0329104a5df2             3612 main/binary-arm64/Packages
+ f2d363b552166e19623c7e27a81d2a3199e575d5             1162 main/binary-arm64/Packages.gz
+SHA256:
+ ce48df2934117121998d84ca1deb9195011a62f395dfc64555344bdb9703d9d4             3612 main/binary-arm64/Packages
+ 425a9a900f85825d7f49439e793a8ff4d33d1a107fde045d8d88a86e05c1a3da             1162 main/binary-arm64/Packages.gz
+SHA512:
+ 180d5da4ec2cd61aff458c759c9a06470af7205ca7b610b8cc2179a1134c3f443e2c1183039dbadf57260a53bc93b171ae50e4c8c3692858316e6165111c3f68             3612 main/binary-arm64/Packages
+ 22ceeee28f9e1ce063be4503b2f944ed70451bad3a6374745172fe95f4d292ed01b2d9091639b8b03b4b6aaefcf71c661948117753d8fbf1ba06fe9e806afb6d             1162 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQSlkrASJT4onpZ1KUut6ED987APxAUCaxLPZgAKCRCt6ED987AP
+xC/FAQDQDtA93tLEzNu8tN2tMPy5tLkoWJT0eafzRTEf0qGDlgEAtWrufXe+3U5F
+51h1LklRayXDiQXnAQuzqr9hfdY/EQk=
+=rR8q
+-----END PGP SIGNATURE-----
