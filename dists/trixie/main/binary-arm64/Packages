@@ -1,0 +1,72 @@
+Package: pisampler
+Architecture: arm64
+Version: 1.3.0
+Priority: optional
+Section: sound
+Maintainer: PiSampler <dmipet90@users.noreply.github.com>
+Installed-Size: 14724
+Depends: libasound2t64 (>= 1.2.13), libc6 (>= 2.38), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.13.1), libgcc-s1 (>= 4.0), libgl1, libstdc++6 (>= 14), libx11-6, libxext6, libxinerama1, libxrandr2, libxcursor1, libxrender1, libxi6
+Recommends: libcurl4t64, pkexec
+Suggests: libjack-jackd2-0
+Filename: pool/main/p/pisampler/pisampler_1.3.0_arm64.deb
+Size: 4692032
+MD5sum: 51307aff396a2c8207c1357102b03c30
+SHA1: 4f295559f7a3e3b75ae9d4cf92788cd338e2e377
+SHA256: 2af858c675009166898f48cda10120b5e193aa5144224bf3d05120bdf471c21c
+SHA512: fafd86437fdef60b696ed8b13766015400a8352b58bba60da1f501e0fbd1eb2600ca40a437cdc3bedd8a85b217b4ad97f49e10da8865931ee4feda719f4805c5
+Homepage: https://github.com/dmipet90/pisampler-releases
+Description: DIY Raspberry Pi sampler workstation
+ PiSampler is a sampler for the Raspberry Pi with pads, slicing, a step
+ sequencer, a piano roll and an arrange view, played from MIDI controllers.
+ .
+ Installing the package also adds the PiSampler APT repository, so
+ "apt upgrade" installs new versions.
+
+Package: pisampler
+Architecture: arm64
+Version: 1.4.0
+Priority: optional
+Section: sound
+Maintainer: PiSampler <dmipet90@users.noreply.github.com>
+Installed-Size: 14724
+Depends: libasound2t64 (>= 1.2.13), libc6 (>= 2.38), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.13.1), libgcc-s1 (>= 4.0), libgl1, libstdc++6 (>= 14), libx11-6, libxext6, libxinerama1, libxrandr2, libxcursor1, libxrender1, libxi6
+Recommends: libcurl4t64, pkexec
+Suggests: libjack-jackd2-0
+Filename: pool/main/p/pisampler/pisampler_1.4.0_arm64.deb
+Size: 4684372
+MD5sum: 5e40ea01cc542867b3964aea66153979
+SHA1: 8bdb84e49a2808291bd415ba121b1684eaa3d606
+SHA256: 40c6e8db5fefd7b8adcbed5ccde17101ba1b2e0b90dd15b8147f8093496ed8b1
+SHA512: 82fcccc7c80fae322b33b1f2f1f8be85a32c57f2dbb37bd9f811129b6a7999f117bc2ed1c109337b4d6bdd3b5a7ba8326ddca638600358eb4798bf47563f1810
+Homepage: https://github.com/dmipet90/pisampler-releases
+Description: DIY Raspberry Pi sampler workstation
+ PiSampler is a sampler for the Raspberry Pi with pads, slicing, a step
+ sequencer, a piano roll and an arrange view, played from MIDI controllers.
+ .
+ Installing the package also adds the PiSampler APT repository, so
+ "apt upgrade" installs new versions.
+
+Package: pisampler
+Architecture: arm64
+Version: 1.4.1
+Priority: optional
+Section: sound
+Maintainer: PiSampler <dmipet90@users.noreply.github.com>
+Installed-Size: 14724
+Depends: libasound2t64 (>= 1.2.13), libc6 (>= 2.38), libegl1, libfontconfig1 (>= 2.12.6), libfreetype6 (>= 2.13.1), libgcc-s1 (>= 4.0), libgl1, libstdc++6 (>= 14), libx11-6, libxext6, libxinerama1, libxrandr2, libxcursor1, libxrender1, libxi6
+Recommends: libcurl4t64, pkexec
+Suggests: libjack-jackd2-0
+Filename: pool/main/p/pisampler/pisampler_1.4.1_arm64.deb
+Size: 4683084
+MD5sum: f8771d2e628a34edb53c9bb5bc3e5c19
+SHA1: 7de27febe01257c4b7f48065f603587641f8758f
+SHA256: 56a4980edb67b99714e3a52c421d1d6dbaba695e8aff6943c0a17392f5114d6e
+SHA512: f13202f9f95fa9de641a716d14d63474a70f33845fc12a44439bfd9ee76bee132ef8e59ae6bee787c462b32973d8bf84f4d8e97672be7a9a2a3ef084cc406aba
+Homepage: https://github.com/dmipet90/pisampler-releases
+Description: DIY Raspberry Pi sampler workstation
+ PiSampler is a sampler for the Raspberry Pi with pads, slicing, a step
+ sequencer, a piano roll and an arrange view, played from MIDI controllers.
+ .
+ Installing the package also adds the PiSampler APT repository, so
+ "apt upgrade" installs new versions.
+
