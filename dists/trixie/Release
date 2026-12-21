@@ -1,0 +1,21 @@
+Acquire-By-Hash: yes
+Architectures: arm64
+Codename: trixie
+Components: main
+Date: Mon, 21 Dec 2026 21:02:04 +0000
+Description: PiSampler packages for 64-bit Raspberry Pi OS trixie
+Label: PiSampler
+Origin: PiSampler
+Suite: trixie
+MD5Sum:
+ b35353daddd284377570922d5c70921b             3612 main/binary-arm64/Packages
+ 0aae019fa61348a729af6bb52d6f97db             1171 main/binary-arm64/Packages.gz
+SHA1:
+ bc3818052ba3e43374b4037e7abe4553579c699c             3612 main/binary-arm64/Packages
+ 37d966746f2c7999bf44d9254228a7e18e95560f             1171 main/binary-arm64/Packages.gz
+SHA256:
+ b66bb98bbc7e57a971fffa7329b8884e42904e560f9bfd6274d6eaec2618ff20             3612 main/binary-arm64/Packages
+ 987ca575392db7e6df6d59bfaa8efb368b73085f8624426378678726d095ed72             1171 main/binary-arm64/Packages.gz
+SHA512:
+ 62d4da06580e7d46284700019b8508c8155e3c91b6f78bb2998664c2818ba58c6e4aa8b01e207c4ba7ac66af83f8a2615ef3c813711de586707cc4d8f81ab023             3612 main/binary-arm64/Packages
+ d41422efee47b4c4982db08b7f1598b94ba385d9113a1635ab129718dbb971967bb0554f9125b71afc9bbbd87513f35cb8da78467878fcbdba51c9d638534cc1             1171 main/binary-arm64/Packages.gz
